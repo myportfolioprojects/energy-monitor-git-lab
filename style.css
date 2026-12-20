@@ -1,0 +1,21 @@
+/* GitHub 10-laboratoriya — boshlang‘ich o‘quv maketi */
+:root { --primary: #164e63; --accent: #00b4d8; --paper: #fff; --ink: #243246; --muted: #64748b; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #eef3f8; color: var(--ink); font: 16px/1.6 Arial, Helvetica, sans-serif; }
+header { background: var(--primary); color: white; padding: 44px 20px 30px; text-align: center; }
+header h1 { margin: 0; font-size: 2.35rem; }
+header p { margin: 8px 0 18px; opacity: .93; }
+nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 13px; }
+nav a { color: white; text-decoration: none; font-weight: bold; padding: 7px 15px; border: 1px solid rgba(255,255,255,.6); border-radius: 22px; }
+nav a:hover, nav a:focus { background: rgba(255,255,255,.18); }
+main { max-width: 940px; margin: 32px auto; padding: 0 18px; }
+.card { background: var(--paper); border-radius: 16px; padding: 28px; box-shadow: 0 6px 24px rgba(27,45,70,.08); margin-bottom: 18px; border-top: 5px solid var(--accent); }
+.card h2 { margin-top: 0; }
+.kicker { color: var(--primary); font-weight: bold; text-transform: uppercase; font-size: .78rem; letter-spacing: .05em; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; }
+.tile { background: #f8fafc; border: 1px solid #dce6ef; border-radius: 12px; padding: 16px; }
+.tile strong { display: block; margin-bottom: 5px; }
+.tile small { color: var(--muted); }
+.note { border-left: 4px solid var(--accent); padding: 8px 14px; background: #f7faff; }
+footer { padding: 20px; text-align: center; color: #617087; }
+@media (max-width: 480px) { header h1 { font-size: 1.75rem; } .card { padding: 20px; } }
